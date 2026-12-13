@@ -41,3 +41,12 @@ ES: si Python no encuentra los certificados raíz, defina `SSL_CERT_FILE` con un
 Platform / Plateforme / Plataforma: [Argo Workflows documentation](https://argo-workflows.readthedocs.io/en/release-3.4/walk-through/conditionals/).
 
 MIT license. Community project; not an official Argo Workflows integration.
+
+
+## Mise à jour / Update / Actualización
+
+Le script Argo vérifie la taille de la réponse avant son décodage, y compris pour un JSON suivi d’espaces.
+
+Check the Argo response byte limit before decoding.
+
+Comprobar el límite de bytes de la respuesta Argo antes de decodificar.
